@@ -1,0 +1,166 @@
+{
+  "heading": "Four rules of Congruence of triangles",
+  "topics": [
+    {
+        "heading": "Four rules of Congruence of triangles",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What does it mean if two triangles are congruent?"],
+    "options": [
+      { "text": "Their areas are equal" },
+      { "text": "Their angles are equal" },
+      { "text": "Their shapes and sizes are exactly the same" },
+      { "text": "They are similar but not equal" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["If AB = DE, BC = EF, AC = DF, then ∆ABC ≅ ∆DEF by which rule?"],
+    "options": [
+      { "text": "ASA" },
+      { "text": "RHS" },
+      { "text": "SSS" },
+      { "text": "AAS" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["In the ASA criterion, two ______ and the ______ side must be equal in both triangles."],
+    "input": ["",""],
+    "answer": ["angles", "included"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["The SAS rule requires two ______ and the______ angle to be equal in both triangles."],
+    "input": ["",""],
+    "answer": ["sides", "included"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which of the following triangle pairs can be proved congruent using SSS rule?"],
+    "options": [
+      { "text": "∆PQR and ∆XYZ with PQ = XY, QR = YZ, PR = XZ" },
+      { "text": "∆PQR and ∆XYZ with ∠P = ∠X, ∠Q = ∠Y, QR = YZ" },
+      { "text": "∆PQR and ∆XYZ with PQ = XY, ∠Q = ∠Y, PR = XZ" },
+      { "text": "∆PQR and ∆XYZ with ∠P = ∠X, ∠R = ∠Z, ∠Q = ∠Y" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which of the following is not required for SSS congruence?"],
+    "options": [
+      { "text": "One angle" },
+      { "text": "First side" },
+      { "text": "Second side" },
+      { "text": "Third side" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["In SAS, the angle must be:"],
+    "options": [
+      { "text": "The largest angle." },
+      { "text": "Between the two given sides." },
+      { "text": "A right angle." },
+      { "text": "Outside the given two sides." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which rule proves ∆ABC ≅ ∆DEF if AB = DE, ∠B = ∠E, and BC = EF?"],
+    "options": [
+      { "text": "SSS" },
+      { "text": "ASA" },
+      { "text": "SAS" },
+      { "text": "AAS" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["In ASA, what must be true for two triangles to be congruent?"],
+    "options": [
+      { "text": "Any two angles and any side are equal" },
+      { "text": "All angles are equal" },
+      { "text": "Two sides and an angle between them are equal." },
+      { "text": "Two angles and the side between them are equal" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["If triangle ABC and triangle DEF have ∠A = ∠D, ∠C = ∠F, and AC = DF, then the triangles are congruent by:"],
+    "options": [
+      { "text": "ASA" },
+      { "text": "SSS" },
+      { "text": "AAS" },
+      { "text": "RHS" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["A triangle has ∠X = 50°, ∠Y = 60°, and side XZ = 5 cm.<BR> Another triangle has ∠P = 50°, ∠Q = 60°, and side PR = 5 cm.<BR> The triangles are congruent by______rule."],
+    "input": [""],
+    "answer":["AAS"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which of the following proves triangle congruence by AAS?"],
+    "options": [
+      { "text": "∠A = ∠D, ∠B = ∠E, BC = EF" },
+      { "text": "∠A = ∠D, ∠C = ∠F, AB = DE" },
+      { "text": "∠B = ∠E, ∠C = ∠F, AB = DE" },
+      { "text": "All of the above." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which part is not required in AAS congruence?"],
+    "options": [
+      { "text": "An included side" },
+      { "text": "Two angles" },
+      { "text": "One side" },
+      { "text": "A triangle" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["AAS and ASA are different because:"],
+    "options": [
+      { "text": "AAS has included side" },
+      { "text": "AAS uses two sides" },
+      { "text": "AAS has side not between angles" },
+      { "text": "AAS uses only one angle" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["A triangle has ∠X = 50°, ∠Y = 60°, and side XZ = 15 cm.<BR> Another triangle has ∠P = 50°, ∠Q = 60°, and side PR = 15 cm.<BR> The triangles are congruent by______rule."],
+    "input": [""],
+    "answer": "AAS"
+  },
+  {
+    "questionNo": 16,
+    "question": ["Triangle ABC and triangle DEF are congruent by SAS. If AB = DE, ∠B = ∠E, and BC = EF, then angle ∠A equals angle ______ and angle ∠C equals angle ______"],
+    "input": ["",""],
+    "answer": ["D","F"]
+  }
+]
+
+
+
+
+
+      }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "heading": "Perimeter and Area of a Parallelogram",
+  "topics": [
+    {
+        "heading": "Perimeter and Area of a Parallelogram",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A parallelogram has side lengths of 15 cm and 10 cm. What is the perimeter?"],
+    "options": [
+      { "text": "25 cm" },
+      { "text": "50 cm" },
+      { "text": "60 cm" },
+      { "text": "75 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["If the perimeter of a parallelogram is 64 cm and one side is 18 cm, what is the other side?"],
+    "options": [
+      { "text": "12 cm" },
+      { "text": "18 cm" },
+      { "text": "16 cm" },
+      { "text": "14 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["If one pair of opposite sides of a parallelogram is 22 cm each and the other pair is 18 cm each, what is the perimeter?"],
+    "options": [
+      { "text": "40 cm" },
+      { "text": "80 cm" },
+      { "text": "88 cm" },
+      { "text": "64 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["The perimeter of a parallelogram is 144 cm. If the difference between its adjacent sides is 6 cm, what is the length of the shorter side?"],
+    "options": [
+      { "text": "30 cm" },
+      { "text": "36 cm" },
+      { "text": "33 cm" },
+      { "text": "34 cm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["The perimeter of a parallelogram is equal to the perimeter of a square with side 18 cm. If one side of the parallelogram is 20 cm, find the other side."],
+    "options": [
+      { "text": "16 cm" },
+      { "text": "14 cm" },
+      { "text": "12 cm" },
+      { "text": "18 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Find the area of a parallelogram with base 10 cm and height 6 cm.<br>Area = ______ cm²"],
+    "input": [""],
+    "answer": ["60"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["A parallelogram has an area of 120 cm² and a base of 12 cm.<br> Then its height is ______ cm"],
+    "input": [""],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["A parallelogram has a base of 25 cm. The height is 60% of the base. Find the area.<br>Area = ______ cm²"],
+    "input": [""],
+    "answer": ["375"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["The base of a parallelogram is three times its height. If the area is 243 cm², find base and height.<br>Base = ______ cm, Height = ______ cm"],
+    "input": ["",""],
+    "answer": ["27","9"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["The area of a parallelogram is 312 cm². If the base is tripled and the height is halved, what will be the new area?<br>Area = ______ cm²"],
+    "input": [""],
+    "answer": ["468"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["The base of a parallelogram is 10 cm and the area is 200 cm². If the base is increased to 20 cm, what should be the new height to keep the area the same?<br>New height = ______ cm"],
+    "input": [""],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["Find the area of the following parallelogram."],
+    "options": [
+      { "text": "60.1 cm²" },
+      { "text": "65 cm²" },
+      { "text": "65.5 cm²" },
+      { "text": "70 cm²" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["A parallelogram has a perimeter of 80 cm. One side is 26 cm and the height corresponding to the other side is 10 cm.<br>Then the other side is ______ cm and <br>the area is ______ cm²"],
+    "input": ["",""],
+    "answer": ["14","260"],
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["The area of a parallelogram is 240 cm², and the base is 16 cm. The side is 12 cm.<br>Then the height is ______ cm and<br> the perimeter is ______ cm"],
+    "input": ["",""],
+    "answer": ["15","56"],
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["A parallelogram has a base of 25 cm, a side of 16 cm, and an area of 300 cm².<br>Then the height is ______ cm and<br> the perimeter is ______ cm"],
+    "input": ["",""],
+    "answer": ["12","82"],
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["What is the value of the pronumerals in the shape below:<br>a = ______ degree, b = ______ degree, c = ______ degree"],
+    "input": ["","",""],
+    "answer": ["83","97","83"],
+    "image": "./assests/images/question/6.png"
+  }
+]
+
+
+      }
+  ]
+}
